@@ -17,7 +17,7 @@ jobs:
       run: echo "${{ secrets.DOCKER_PASSWORD }}" | docker login -u "${{ secrets.DOCKER_USERNAME }}" --password-stdin
 
     - name: Build Image
-      run: docker build -t mayur/devops-project .
+      run: docker build -t mayurg74/devops-project:latest .
 
     - name: Push Image
-      run: docker push mayur/devops-project
+      run: docker push mayurg74/devops-project:latest
